@@ -1,0 +1,101 @@
+.macbook-pro {
+  background-color: #ffffff;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+}
+
+.text_svg {
+  margin-top: 890px;
+}
+
+.macbook-pro .div {
+  background-color: #ffffff;
+  width: 1728px;
+  height: 1962px;
+  position: relative;
+}
+
+.macbook-pro .overlap-group {
+  position: absolute;
+  width: 842px;
+  height: 1117px;
+  top: 0;
+  left: 882px;
+  border: 1px solid;
+  border-color: #060606;
+  background-image: url(https://c.animaapp.com/meuw5vbyhWZOKI/img/unsplash-ass72famtyq.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.macbook-pro .frame {
+  position: relative;
+  top: 38px;
+  left: 534px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: #9f2f2f;
+  border-radius: 196px;
+}
+
+.macbook-pro .text-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Bahnschrift-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.macbook-pro .img {
+  position: absolute;
+  width: 847px;
+  height: 190px;
+  top: 287px;
+  left: 28px;
+  object-fit: cover;
+}
+
+.macbook-pro .image {
+  position: absolute;
+  width: 843px;
+  height: 83px;
+  top: 1231px;
+  left: 36px;
+  object-fit: cover;
+}
+
+.macbook-pro .p {
+  position: absolute;
+  width: 752px;
+  top: 501px;
+  left: 29px;
+  font-family: "Bahnschrift-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.macbook-pro .div-wrapper {
+  position: absolute;
+  top: 701px;
+  left: 29px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: #9f2f2f;
+  border-radius: 196px;
+}
